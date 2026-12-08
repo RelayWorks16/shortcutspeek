@@ -12663,6 +12663,118 @@
         },
         {
           "aliases" : [
+            "Markdown",
+            "箇条書き構文"
+          ],
+          "category" : "Markdown入力",
+          "id" : "notion.markdown-bulleted-list",
+          "keyLabel" : "* \/ - \/ + を入力 → Space",
+          "legacyTitles" : [
+
+          ],
+          "note" : "新しい行または既存ブロックの先頭で半角記号を入力し、続けてSpaceを押します。同時押しではありません。公式は英語\/QWERTY配列を前提とします。",
+          "title" : "箇条書きリストを入力"
+        },
+        {
+          "aliases" : [
+            "Markdown",
+            "チェックボックス構文"
+          ],
+          "category" : "Markdown入力",
+          "id" : "notion.markdown-checkbox",
+          "keyLabel" : "[] を入力 → Space",
+          "legacyTitles" : [
+
+          ],
+          "note" : "新しい行または既存ブロックの先頭で半角記号を入力し、続けてSpaceを押します。同時押しではありません。公式は英語\/QWERTY配列を前提とします。角括弧の間には空白を入れません。",
+          "title" : "チェックボックスを入力"
+        },
+        {
+          "aliases" : [
+            "Markdown",
+            "番号リスト構文"
+          ],
+          "category" : "Markdown入力",
+          "id" : "notion.markdown-numbered-list",
+          "keyLabel" : "1. \/ a. \/ i. を入力 → Space",
+          "legacyTitles" : [
+
+          ],
+          "note" : "新しい行または既存ブロックの先頭で半角記号を入力し、続けてSpaceを押します。同時押しではありません。公式は英語\/QWERTY配列を前提とします。",
+          "title" : "番号付きリストを入力"
+        },
+        {
+          "aliases" : [
+            "Markdown",
+            "見出し1構文"
+          ],
+          "category" : "Markdown入力",
+          "id" : "notion.markdown-heading1",
+          "keyLabel" : "# を入力 → Space",
+          "legacyTitles" : [
+
+          ],
+          "note" : "新しい行または既存ブロックの先頭で半角記号を入力し、続けてSpaceを押します。同時押しではありません。公式は英語\/QWERTY配列を前提とします。",
+          "title" : "見出し1を入力"
+        },
+        {
+          "aliases" : [
+            "Markdown",
+            "見出し2構文"
+          ],
+          "category" : "Markdown入力",
+          "id" : "notion.markdown-heading2",
+          "keyLabel" : "## を入力 → Space",
+          "legacyTitles" : [
+
+          ],
+          "note" : "新しい行または既存ブロックの先頭で半角記号を入力し、続けてSpaceを押します。同時押しではありません。公式は英語\/QWERTY配列を前提とします。",
+          "title" : "見出し2を入力"
+        },
+        {
+          "aliases" : [
+            "Markdown",
+            "見出し3構文"
+          ],
+          "category" : "Markdown入力",
+          "id" : "notion.markdown-heading3",
+          "keyLabel" : "### を入力 → Space",
+          "legacyTitles" : [
+
+          ],
+          "note" : "新しい行または既存ブロックの先頭で半角記号を入力し、続けてSpaceを押します。同時押しではありません。公式は英語\/QWERTY配列を前提とします。",
+          "title" : "見出し3を入力"
+        },
+        {
+          "aliases" : [
+            "Markdown",
+            "トグル構文"
+          ],
+          "category" : "Markdown入力",
+          "id" : "notion.markdown-toggle",
+          "keyLabel" : "> を入力 → Space",
+          "legacyTitles" : [
+
+          ],
+          "note" : "新しい行または既存ブロックの先頭で半角記号を入力し、続けてSpaceを押します。同時押しではありません。公式は英語\/QWERTY配列を前提とします。",
+          "title" : "トグルリストを入力"
+        },
+        {
+          "aliases" : [
+            "Markdown",
+            "引用構文"
+          ],
+          "category" : "Markdown入力",
+          "id" : "notion.markdown-quote",
+          "keyLabel" : "\" を入力 → Space",
+          "legacyTitles" : [
+
+          ],
+          "note" : "新しい行または既存ブロックの先頭で半角記号を入力し、続けてSpaceを押します。同時押しではありません。公式は英語\/QWERTY配列を前提とします。",
+          "title" : "引用ブロックを入力"
+        },
+        {
+          "aliases" : [
             "検索",
             "最近見たページ"
           ],
@@ -73036,6 +73148,6 @@
       }
     }
   ],
-  "revision" : 20261245,
+  "revision" : 20261246,
   "schemaVersion" : 2
 }
