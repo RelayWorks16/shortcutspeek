@@ -26120,6 +26120,34 @@
       "items" : [
         {
           "aliases" : [
+            "最近の作業項目",
+            "quick search"
+          ],
+          "category" : "検索",
+          "id" : "jira.quick-search",
+          "keyLabel" : "\/",
+          "legacyTitles" : [
+            "クイック検索"
+          ],
+          "note" : "Jiraの設定でキーボードショートカットが有効な場合。入力欄の外で使います。",
+          "title" : "クイック検索"
+        },
+        {
+          "aliases" : [
+            "Issueを編集",
+            "課題を編集"
+          ],
+          "category" : "作業項目",
+          "id" : "jira.edit-backlog-item",
+          "keyLabel" : "E",
+          "legacyTitles" : [
+            "Issueを編集"
+          ],
+          "note" : "スクラムバックログで作業項目を選択し、入力欄の外で使います。キーボードショートカットが有効な場合。",
+          "title" : "バックログの作業項目を編集"
+        },
+        {
+          "aliases" : [
             "bold"
           ],
           "category" : "本文編集",
@@ -73148,6 +73176,6 @@
       }
     }
   ],
-  "revision" : 20261246,
+  "revision" : 20261247,
   "schemaVersion" : 2
 }
