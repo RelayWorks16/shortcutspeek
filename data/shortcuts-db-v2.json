@@ -26524,6 +26524,20 @@
       "items" : [
         {
           "aliases" : [
+            "最終セル",
+            "add row"
+          ],
+          "category" : "表",
+          "id" : "confluence.table-append-row",
+          "keyLabel" : "Tab",
+          "legacyTitles" : [
+
+          ],
+          "note" : "表の最後のセルにカーソルがある場合。",
+          "title" : "表の末尾に行を追加"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "全般・移動",
@@ -73176,6 +73190,6 @@
       }
     }
   ],
-  "revision" : 20261247,
+  "revision" : 20261248,
   "schemaVersion" : 2
 }
