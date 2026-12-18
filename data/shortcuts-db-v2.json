@@ -13944,7 +13944,7 @@
           ],
           "category" : "文章・書式",
           "id" : "linear.strike",
-          "keyLabel" : "⇧⌘S",
+          "keyLabel" : "⇧⌘X",
           "legacyTitles" : [
 
           ],
@@ -73191,6 +73191,6 @@
       }
     }
   ],
-  "revision" : 20261249,
+  "revision" : 20261250,
   "schemaVersion" : 2
 }
