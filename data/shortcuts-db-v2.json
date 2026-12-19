@@ -48062,6 +48062,19 @@
       "items" : [
         {
           "aliases" : [
+            "イベントを作成"
+          ],
+          "category" : "予定",
+          "id" : "notion-calendar.create-event",
+          "keyLabel" : "C",
+          "legacyTitles" : [
+            "予定を作成"
+          ],
+          "note" : "カレンダーで新しい予定を作成する単独キーです。",
+          "title" : "予定を作成"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "移動",
@@ -73191,6 +73204,6 @@
       }
     }
   ],
-  "revision" : 20261250,
+  "revision" : 20261251,
   "schemaVersion" : 2
 }
