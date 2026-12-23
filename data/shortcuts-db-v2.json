@@ -53566,6 +53566,74 @@
         },
         {
           "aliases" : [
+            "検索候補",
+            "候補行"
+          ],
+          "category" : "検索",
+          "id" : "chrome.search-suggestion-rows",
+          "keyLabel" : "↑ \/ ↓",
+          "legacyTitles" : [
+
+          ],
+          "note" : "検索候補の一覧が表示されている場合。",
+          "platforms" : [
+            "desktop"
+          ],
+          "title" : "検索候補の行を上下に移動"
+        },
+        {
+          "aliases" : [
+            "検索候補",
+            "候補ボタン"
+          ],
+          "category" : "検索",
+          "id" : "chrome.search-suggestion-options",
+          "keyLabel" : "Tab \/ ⇧Tab",
+          "legacyTitles" : [
+
+          ],
+          "note" : "検索候補の一覧が表示されている場合。AIモード、操作ボタン、検索キーワード、削除ボタンなどの選択肢を移動します。",
+          "platforms" : [
+            "desktop"
+          ],
+          "title" : "検索候補内の選択肢を前後に移動"
+        },
+        {
+          "aliases" : [
+            "検索候補",
+            "確定"
+          ],
+          "category" : "検索",
+          "id" : "chrome.open-search-suggestion",
+          "keyLabel" : "Return",
+          "legacyTitles" : [
+
+          ],
+          "note" : "検索候補が強調表示されている場合。",
+          "platforms" : [
+            "desktop"
+          ],
+          "title" : "選択中の検索候補を開く"
+        },
+        {
+          "aliases" : [
+            "検索候補",
+            "入力を戻す"
+          ],
+          "category" : "検索",
+          "id" : "chrome.restore-search-input",
+          "keyLabel" : "Esc",
+          "legacyTitles" : [
+
+          ],
+          "note" : "検索候補の一覧が表示されている場合。検索欄を最初に入力した文字列へ戻します。",
+          "platforms" : [
+            "desktop"
+          ],
+          "title" : "元の検索入力に戻して候補を閉じる"
+        },
+        {
+          "aliases" : [
             "URL補完"
           ],
           "category" : "検索",
@@ -73204,6 +73272,6 @@
       }
     }
   ],
-  "revision" : 20261251,
+  "revision" : 20261252,
   "schemaVersion" : 2
 }
