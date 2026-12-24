@@ -65085,8 +65085,8 @@
 
       ],
       "notice" : {
-        "details" : "Arc for macOSの標準ショートカットです。一部はArcの設定で変更できます。番号キーは該当位置のタブ・Space・Splitを対象にします。",
-        "summary" : "Arcの確認済みショートカット"
+        "details" : "公式発表では2026年12月22日にMac・Windows版の動作とログインが終了しました。この一覧は終了前のショートカット記録です。現在の動作を保証するものではありません。Arc Searchのモバイル版とは異なります。",
+        "summary" : "Arc for macOSはサービス終了済み"
       }
     },
     {
@@ -73272,6 +73272,6 @@
       }
     }
   ],
-  "revision" : 20261252,
+  "revision" : 20261253,
   "schemaVersion" : 2
 }
