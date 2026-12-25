@@ -18999,6 +18999,21 @@
         },
         {
           "aliases" : [
+            "キーボードショートカット",
+            "操作一覧",
+            "ヘルプ"
+          ],
+          "category" : "ボード操作",
+          "id" : "trello.shortcuts",
+          "keyLabel" : "?",
+          "legacyTitles" : [
+
+          ],
+          "note" : "設定の「キーボードショートカットを無効化」がオフの場合。単独キーです。",
+          "title" : "ショートカット一覧を表示"
+        },
+        {
+          "aliases" : [
             "ボード切替"
           ],
           "category" : "ボード操作",
@@ -31493,6 +31508,104 @@
             "プレビューを開く"
           ],
           "title" : "プレビューを開く"
+        },
+        {
+          "aliases" : [
+            "Toggle Preview Fullscreen",
+            "Preview"
+          ],
+          "category" : "プレビュー",
+          "id" : "framer.preview-fullscreen",
+          "keyLabel" : "⇧⌘F",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プレビュー画面で使用。",
+          "title" : "プレビュー: 全画面表示を切り替え"
+        },
+        {
+          "aliases" : [
+            "Toggle Highlights",
+            "Preview"
+          ],
+          "category" : "プレビュー",
+          "id" : "framer.preview-highlights",
+          "keyLabel" : "⇧⌘H",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プレビュー画面で使用。",
+          "title" : "プレビュー: ハイライト表示を切り替え"
+        },
+        {
+          "aliases" : [
+            "Refresh",
+            "Preview"
+          ],
+          "category" : "プレビュー",
+          "id" : "framer.preview-refresh",
+          "keyLabel" : "⌘R",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プレビュー画面で使用。",
+          "title" : "プレビュー: 再読み込み"
+        },
+        {
+          "aliases" : [
+            "Inspect",
+            "Preview"
+          ],
+          "category" : "プレビュー",
+          "id" : "framer.preview-inspect",
+          "keyLabel" : "⌘I",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プレビュー画面で使用。",
+          "title" : "プレビュー: 要素を検証"
+        },
+        {
+          "aliases" : [
+            "Toggle Responsive",
+            "Preview"
+          ],
+          "category" : "プレビュー",
+          "id" : "framer.preview-responsive",
+          "keyLabel" : "Z",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プレビュー画面で使用。",
+          "title" : "プレビュー: レスポンシブ表示を切り替え"
+        },
+        {
+          "aliases" : [
+            "Preview Next Breakpoint",
+            "Preview"
+          ],
+          "category" : "プレビュー",
+          "id" : "framer.preview-next-breakpoint",
+          "keyLabel" : "⌘.",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プレビュー画面で使用。",
+          "title" : "プレビュー: 次のブレークポイントを表示"
+        },
+        {
+          "aliases" : [
+            "Preview Previous Breakpoint",
+            "Preview"
+          ],
+          "category" : "プレビュー",
+          "id" : "framer.preview-previous-breakpoint",
+          "keyLabel" : "⌘,",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プレビュー画面で使用。",
+          "title" : "プレビュー: 前のブレークポイントを表示"
         },
         {
           "aliases" : [
@@ -73272,6 +73385,6 @@
       }
     }
   ],
-  "revision" : 20261253,
+  "revision" : 20261255,
   "schemaVersion" : 2
 }
