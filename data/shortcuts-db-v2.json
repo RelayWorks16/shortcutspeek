@@ -32367,6 +32367,20 @@
         },
         {
           "aliases" : [
+            "Show\/hide comments on-canvas",
+            "コメント表示"
+          ],
+          "category" : "表示",
+          "id" : "webflow.canvas-comments",
+          "keyLabel" : "⇧C",
+          "legacyTitles" : [
+
+          ],
+          "note" : "キャンバスで文字入力欄の外にフォーカスがある場合。",
+          "title" : "キャンバス上のコメントを表示・非表示"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "編集",
@@ -32806,6 +32820,71 @@
           ],
           "note" : "コピー先は最近閲覧した5件のGammaから選びます。",
           "title" : "最近使ったデッキへのコピーを開く"
+        },
+        {
+          "aliases" : [
+            "Quick Edit"
+          ],
+          "category" : "プレゼン",
+          "id" : "gamma.quick-edit",
+          "keyLabel" : "E",
+          "legacyTitles" : [
+            "プレゼン中にクイック編集"
+          ],
+          "note" : "プレゼンテーション中。",
+          "title" : "プレゼン中にクイック編集"
+        },
+        {
+          "aliases" : [
+            "Spotlight"
+          ],
+          "category" : "プレゼン",
+          "id" : "gamma.spotlight",
+          "keyLabel" : "S",
+          "legacyTitles" : [
+            "スポットライトモード切替"
+          ],
+          "note" : "プレゼンテーション中。もう一度押すと解除します。",
+          "title" : "スポットライトモード切替"
+        },
+        {
+          "aliases" : [
+            "Scroll down"
+          ],
+          "category" : "プレゼン",
+          "id" : "gamma.scroll-down",
+          "keyLabel" : "↓",
+          "legacyTitles" : [
+            "スライド内を下にスクロール"
+          ],
+          "note" : "プレゼンテーション中、縦に長いスライドで使用。",
+          "title" : "スライド内を下にスクロール"
+        },
+        {
+          "aliases" : [
+            "Scroll up"
+          ],
+          "category" : "プレゼン",
+          "id" : "gamma.scroll-up",
+          "keyLabel" : "↑",
+          "legacyTitles" : [
+            "スライド内を上にスクロール"
+          ],
+          "note" : "プレゼンテーション中、縦に長いスライドで使用。",
+          "title" : "スライド内を上にスクロール"
+        },
+        {
+          "aliases" : [
+            "Toggle"
+          ],
+          "category" : "プレゼン",
+          "id" : "gamma.toggle",
+          "keyLabel" : "⏎",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プレゼンテーション中、上下矢印で対話要素を選択してから使用。",
+          "title" : "トグルを開閉"
         },
         {
           "aliases" : [
@@ -73385,6 +73464,6 @@
       }
     }
   ],
-  "revision" : 20261255,
+  "revision" : 20261257,
   "schemaVersion" : 2
 }
