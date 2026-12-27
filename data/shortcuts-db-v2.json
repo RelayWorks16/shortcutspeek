@@ -34112,6 +34112,30 @@
           ],
           "note" : "エディタのタイムライン表示を切り替えます。",
           "title" : "タイムラインを折りたたむ \/ 展開"
+        },
+        {
+          "aliases" : [
+            "Collapse or expand sidebar"
+          ],
+          "category" : "表示・移動",
+          "id" : "clipchamp.toggle-sidebar",
+          "keyLabel" : "⌥⌘2",
+          "legacyTitles" : [
+
+          ],
+          "title" : "サイドバーを折りたたむ \/ 展開"
+        },
+        {
+          "aliases" : [
+            "Collapse or expand sidebar and timeline"
+          ],
+          "category" : "表示・移動",
+          "id" : "clipchamp.toggle-sidebar-timeline",
+          "keyLabel" : "⌥⌘F",
+          "legacyTitles" : [
+
+          ],
+          "title" : "サイドバーとタイムラインを折りたたむ \/ 展開"
         }
       ],
       "matchBundleIDs" : [
@@ -34407,6 +34431,97 @@
           ],
           "note" : "共有操作が利用できる権限の場合。",
           "title" : "フィードバックを共有"
+        },
+        {
+          "aliases" : [
+            "Prime project navigation panel"
+          ],
+          "category" : "検索・パネル",
+          "id" : "frame-io.focus-project-panel",
+          "keyLabel" : "⇧1",
+          "legacyTitles" : [
+
+          ],
+          "note" : "V4のWebアプリで、文字入力欄の外にフォーカスがある場合。",
+          "title" : "プロジェクトナビゲーションへフォーカス"
+        },
+        {
+          "aliases" : [
+            "Toggle project navigation panel"
+          ],
+          "category" : "検索・パネル",
+          "id" : "frame-io.toggle-project-panel",
+          "keyLabel" : "⌥1",
+          "legacyTitles" : [
+
+          ],
+          "note" : "V4のWebアプリで、文字入力欄の外にフォーカスがある場合。",
+          "title" : "プロジェクトナビゲーションを表示 \/ 非表示"
+        },
+        {
+          "aliases" : [
+            "Prime main panel"
+          ],
+          "category" : "検索・パネル",
+          "id" : "frame-io.focus-main-panel",
+          "keyLabel" : "⇧2",
+          "legacyTitles" : [
+
+          ],
+          "note" : "V4のWebアプリで、文字入力欄の外にフォーカスがある場合。",
+          "title" : "メインパネルへフォーカス"
+        },
+        {
+          "aliases" : [
+            "Prime viewer panel"
+          ],
+          "category" : "検索・パネル",
+          "id" : "frame-io.focus-viewer-panel",
+          "keyLabel" : "⇧3",
+          "legacyTitles" : [
+
+          ],
+          "note" : "V4のWebアプリで、文字入力欄の外にフォーカスがある場合。",
+          "title" : "ビューアへフォーカス"
+        },
+        {
+          "aliases" : [
+            "Toggle viewer panel"
+          ],
+          "category" : "検索・パネル",
+          "id" : "frame-io.toggle-viewer-panel",
+          "keyLabel" : "⌥3",
+          "legacyTitles" : [
+
+          ],
+          "note" : "V4のWebアプリで、文字入力欄の外にフォーカスがある場合。",
+          "title" : "ビューアを表示 \/ 非表示"
+        },
+        {
+          "aliases" : [
+            "Prime details panel"
+          ],
+          "category" : "検索・パネル",
+          "id" : "frame-io.focus-details-panel",
+          "keyLabel" : "⇧4",
+          "legacyTitles" : [
+
+          ],
+          "note" : "V4のWebアプリで、文字入力欄の外にフォーカスがある場合。",
+          "title" : "詳細パネルへフォーカス"
+        },
+        {
+          "aliases" : [
+            "Toggle details panel"
+          ],
+          "category" : "検索・パネル",
+          "id" : "frame-io.toggle-details-panel",
+          "keyLabel" : "⌥4",
+          "legacyTitles" : [
+
+          ],
+          "note" : "V4のWebアプリで、文字入力欄の外にフォーカスがある場合。",
+          "title" : "詳細パネルを表示 \/ 非表示"
         },
         {
           "aliases" : [
@@ -73464,6 +73579,6 @@
       }
     }
   ],
-  "revision" : 20261257,
+  "revision" : 20261259,
   "schemaVersion" : 2
 }
