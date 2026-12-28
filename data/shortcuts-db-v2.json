@@ -35501,7 +35501,7 @@
           "legacyTitles" : [
 
           ],
-          "note" : "Expert Editorで使います。BusinessまたはEnterpriseとTranslation Flowアドオンが必要です。",
+          "note" : "対応するDeepL Proプランで保存したファイル翻訳が対象。所有者またはレビュー担当者の編集権限と、AWSを処理委託先に含む契約が必要です。",
           "title" : "翻訳セグメントを承認"
         }
       ],
@@ -40555,6 +40555,60 @@
             "desktop"
           ],
           "title" : "音声入力を開始・停止"
+        },
+        {
+          "aliases" : [
+            "Quick write",
+            "Dictate anywhere",
+            "Right Command"
+          ],
+          "category" : "クイック書き込み",
+          "id" : "claude.quick-write-dictate",
+          "keyLabel" : "右⌘（長押し）",
+          "legacyTitles" : [
+
+          ],
+          "note" : "macOS 14以降・Claude Desktop 19.28495.0以降のFree\/Pro\/Max\/Ultra向けベータ。Dictate anywhereを有効にし、アクセシビリティ・マイク権限を許可した場合の既定値。対応するテキスト欄で右側のキーを長押しし、終わったら離します。ターミナル・パスワード欄・除外アプリでは使えません。入力先がなければクリップボードへコピーします。",
+          "platforms" : [
+            "desktop"
+          ],
+          "title" : "カーソル位置へ音声入力"
+        },
+        {
+          "aliases" : [
+            "Quick write",
+            "Write for me",
+            "Speak"
+          ],
+          "category" : "クイック書き込み",
+          "id" : "claude.quick-write-speak",
+          "keyLabel" : "右⌘ + 右⌥（長押し）",
+          "legacyTitles" : [
+
+          ],
+          "note" : "macOS 14以降・Claude Desktop 19.28495.0以降のFree\/Pro\/Max\/Ultra向けベータ。Dictate anywhereを有効にし、アクセシビリティ・マイク権限を許可した場合の既定値。対応するテキスト欄で右側のキーを長押しし、終わったら離します。ターミナル・パスワード欄・除外アプリでは使えません。変更したいテキストは先に選択します。",
+          "platforms" : [
+            "desktop"
+          ],
+          "title" : "音声で文章作成・編集を依頼"
+        },
+        {
+          "aliases" : [
+            "Quick write",
+            "Write for me",
+            "Type"
+          ],
+          "category" : "クイック書き込み",
+          "id" : "claude.quick-write-type",
+          "keyLabel" : "右⌥（長押し）",
+          "legacyTitles" : [
+
+          ],
+          "note" : "macOS 14以降・Claude Desktop 19.28495.0以降のFree\/Pro\/Max\/Ultra向けベータ。Dictate anywhereを有効にし、アクセシビリティ・マイク権限を許可した場合の既定値。対応するテキスト欄で右側のキーを長押しし、終わったら離します。ターミナル・パスワード欄・除外アプリでは使えません。キーを押したまま依頼を入力します。Google Docsの編集対象は依頼欄へ貼り付けます。",
+          "platforms" : [
+            "desktop"
+          ],
+          "title" : "文字入力で文章作成・編集を依頼"
         },
         {
           "aliases" : [
@@ -73579,6 +73633,6 @@
       }
     }
   ],
-  "revision" : 20261259,
+  "revision" : 20261261,
   "schemaVersion" : 2
 }
