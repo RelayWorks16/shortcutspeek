@@ -19222,6 +19222,34 @@
         },
         {
           "aliases" : [
+            "Label color",
+            "ラベル色"
+          ],
+          "category" : "カード",
+          "id" : "trello.label-color",
+          "keyLabel" : "0〜9",
+          "legacyTitles" : [
+
+          ],
+          "note" : "ボード上の対象カードにポインターを置いた状態。各数字はラベルの色に対応します。",
+          "title" : "番号に対応するラベルを追加・解除"
+        },
+        {
+          "aliases" : [
+            "Add member",
+            "担当者追加"
+          ],
+          "category" : "カード",
+          "id" : "trello.add-member",
+          "keyLabel" : "A",
+          "legacyTitles" : [
+
+          ],
+          "note" : "対象カードにポインターを置くか、カードを開いた状態。",
+          "title" : "カードのメンバー追加を開く"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "カード操作",
@@ -42243,6 +42271,102 @@
         },
         {
           "aliases" : [
+            "New from template"
+          ],
+          "category" : "ファイル",
+          "id" : "adobe-illustrator.new-template",
+          "keyLabel" : "⇧⌘N",
+          "legacyTitles" : [
+
+          ],
+          "title" : "テンプレートから新規作成"
+        },
+        {
+          "aliases" : [
+            "New without dialog"
+          ],
+          "category" : "ファイル",
+          "id" : "adobe-illustrator.new-default",
+          "keyLabel" : "⌥⌘N",
+          "legacyTitles" : [
+
+          ],
+          "title" : "新規ダイアログなしで作成"
+        },
+        {
+          "aliases" : [
+            "Place"
+          ],
+          "category" : "ファイル",
+          "id" : "adobe-illustrator.place",
+          "keyLabel" : "⇧⌘P",
+          "legacyTitles" : [
+
+          ],
+          "title" : "ファイルを配置"
+        },
+        {
+          "aliases" : [
+            "File Information"
+          ],
+          "category" : "ファイル",
+          "id" : "adobe-illustrator.file-info",
+          "keyLabel" : "⌥⇧⌘I",
+          "legacyTitles" : [
+
+          ],
+          "title" : "ファイル情報を開く"
+        },
+        {
+          "aliases" : [
+            "Document Setup"
+          ],
+          "category" : "ファイル",
+          "id" : "adobe-illustrator.document-setup",
+          "keyLabel" : "⌥⌘P",
+          "legacyTitles" : [
+
+          ],
+          "title" : "ドキュメント設定を開く"
+        },
+        {
+          "aliases" : [
+            "Browse in Bridge"
+          ],
+          "category" : "ファイル",
+          "id" : "adobe-illustrator.browse-bridge",
+          "keyLabel" : "⌥⌘O",
+          "legacyTitles" : [
+
+          ],
+          "title" : "Adobe Bridgeで参照"
+        },
+        {
+          "aliases" : [
+            "Close"
+          ],
+          "category" : "ファイル",
+          "id" : "adobe-illustrator.close",
+          "keyLabel" : "⌘W",
+          "legacyTitles" : [
+
+          ],
+          "title" : "ドキュメントを閉じる"
+        },
+        {
+          "aliases" : [
+            "Save a Copy"
+          ],
+          "category" : "ファイル",
+          "id" : "adobe-illustrator.save-copy",
+          "keyLabel" : "⌥⌘S",
+          "legacyTitles" : [
+
+          ],
+          "title" : "コピーを保存"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "編集",
@@ -43849,6 +43973,45 @@
 
           ],
           "title" : "Webモジュールへ移動"
+        },
+        {
+          "aliases" : [
+            "Module Picker"
+          ],
+          "category" : "共通",
+          "id" : "adobe-lightroom-classic.show-module-picker",
+          "keyLabel" : "F5",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Macのファンクションキー設定によってFnキーの併用が必要です。",
+          "title" : "モジュールピッカーを表示・非表示"
+        },
+        {
+          "aliases" : [
+            "Left panels"
+          ],
+          "category" : "共通",
+          "id" : "adobe-lightroom-classic.show-left-panels",
+          "keyLabel" : "F7",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Macのファンクションキー設定によってFnキーの併用が必要です。",
+          "title" : "左側パネルを表示・非表示"
+        },
+        {
+          "aliases" : [
+            "Right panels"
+          ],
+          "category" : "共通",
+          "id" : "adobe-lightroom-classic.show-right-panels",
+          "keyLabel" : "F8",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Macのファンクションキー設定によってFnキーの併用が必要です。",
+          "title" : "右側パネルを表示・非表示"
         },
         {
           "aliases" : [
@@ -73633,6 +73796,6 @@
       }
     }
   ],
-  "revision" : 20261261,
+  "revision" : 20261264,
   "schemaVersion" : 2
 }
