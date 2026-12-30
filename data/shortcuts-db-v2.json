@@ -44655,6 +44655,45 @@
       "items" : [
         {
           "aliases" : [
+            "Open most recent project"
+          ],
+          "category" : "プロジェクト",
+          "id" : "adobe-after-effects.open-recent-project",
+          "keyLabel" : "⌥⇧⌘P",
+          "legacyTitles" : [
+
+          ],
+          "note" : "最近開いたプロジェクトを対象にします。",
+          "title" : "直近のプロジェクトを開く"
+        },
+        {
+          "aliases" : [
+            "New folder in Project panel"
+          ],
+          "category" : "プロジェクト",
+          "id" : "adobe-after-effects.new-project-folder",
+          "keyLabel" : "⌥⇧⌘N",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プロジェクトパネル内のフォルダーが対象です。",
+          "title" : "プロジェクトパネルにフォルダーを作成"
+        },
+        {
+          "aliases" : [
+            "Find in Project panel"
+          ],
+          "category" : "プロジェクト",
+          "id" : "adobe-after-effects.find-project",
+          "keyLabel" : "⌘F",
+          "legacyTitles" : [
+
+          ],
+          "note" : "プロジェクトパネル内の項目を検索します。",
+          "title" : "プロジェクトパネル内を検索"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "プロジェクト",
@@ -44939,6 +44978,32 @@
       "items" : [
         {
           "aliases" : [
+            "Left channel"
+          ],
+          "category" : "波形編集",
+          "id" : "adobe-audition.activate-left-channel",
+          "keyLabel" : "↑",
+          "legacyTitles" : [
+
+          ],
+          "note" : "波形エディターでステレオファイルを編集中の場合。",
+          "title" : "ステレオファイルの左チャンネルを編集対象にする"
+        },
+        {
+          "aliases" : [
+            "Right channel"
+          ],
+          "category" : "波形編集",
+          "id" : "adobe-audition.activate-right-channel",
+          "keyLabel" : "↓",
+          "legacyTitles" : [
+
+          ],
+          "note" : "波形エディターでステレオファイルを編集中の場合。",
+          "title" : "ステレオファイルの右チャンネルを編集対象にする"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "表示",
@@ -45131,7 +45196,7 @@
           "legacyTitles" : [
 
           ],
-          "note" : "直前のコマンドのダイアログを開き、OKまで実行します。",
+          "note" : "波形エディターのみ。直前のコマンドのダイアログを開き、OKまで実行します。",
           "title" : "直前のコマンドを再実行"
         },
         {
@@ -45144,7 +45209,7 @@
           "legacyTitles" : [
 
           ],
-          "note" : "ダイアログを開きますが、OKは自動実行しません。",
+          "note" : "波形エディターのみ。ダイアログを開きますが、OKは自動実行しません。",
           "title" : "直前のコマンドのダイアログを開く"
         },
         {
@@ -45157,7 +45222,7 @@
           "legacyTitles" : [
 
           ],
-          "note" : "サンプルタイプを変換ダイアログを開きます。",
+          "note" : "波形エディターのみ。サンプルタイプを変換ダイアログを開きます。",
           "title" : "サンプルタイプを変換"
         },
         {
@@ -45170,7 +45235,7 @@
           "legacyTitles" : [
 
           ],
-          "note" : "ノイズリダクション用のノイズプリントを取得します。",
+          "note" : "波形エディターのみ。ノイズリダクション用のノイズプリントを取得します。",
           "title" : "ノイズプリントをキャプチャ"
         },
         {
@@ -46183,6 +46248,45 @@
       "items" : [
         {
           "aliases" : [
+            "Navigate subpages in header"
+          ],
+          "category" : "検索・表示",
+          "id" : "coda.navigate-subpages",
+          "keyLabel" : "矢印キー",
+          "legacyTitles" : [
+
+          ],
+          "note" : "ヘッダー内のサブページナビゲーションが対象です。",
+          "title" : "ヘッダー内のサブページを移動"
+        },
+        {
+          "aliases" : [
+            "Go to highlighted page link"
+          ],
+          "category" : "検索・表示",
+          "id" : "coda.open-highlighted-page",
+          "keyLabel" : "Return",
+          "legacyTitles" : [
+
+          ],
+          "note" : "ページリンクがハイライトされている場合。",
+          "title" : "ハイライトしたページリンクを開く"
+        },
+        {
+          "aliases" : [
+            "Move to parent page"
+          ],
+          "category" : "検索・表示",
+          "id" : "coda.parent-page",
+          "keyLabel" : "⇧Esc",
+          "legacyTitles" : [
+
+          ],
+          "note" : "サブページを表示している場合。",
+          "title" : "サブページから親ページへ移動"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "検索・表示",
@@ -46783,6 +46887,32 @@
       "items" : [
         {
           "aliases" : [
+            "Folder list view"
+          ],
+          "category" : "フォルダー",
+          "id" : "whimsical.folder-list-view",
+          "keyLabel" : "L",
+          "legacyTitles" : [
+
+          ],
+          "note" : "フォルダーを表示中で、入力欄の外にフォーカスがある場合。",
+          "title" : "フォルダーをリスト表示"
+        },
+        {
+          "aliases" : [
+            "Folder grid view"
+          ],
+          "category" : "フォルダー",
+          "id" : "whimsical.folder-grid-view",
+          "keyLabel" : "G",
+          "legacyTitles" : [
+
+          ],
+          "note" : "フォルダーを表示中で、入力欄の外にフォーカスがある場合。",
+          "title" : "フォルダーをグリッド表示"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "共通",
@@ -46831,7 +46961,8 @@
         },
         {
           "aliases" : [
-
+            "Share menu",
+            "共有リンク"
           ],
           "category" : "共通",
           "id" : "whimsical.share",
@@ -46839,6 +46970,7 @@
           "legacyTitles" : [
 
           ],
+          "note" : "Firefoxでは⌥⌘Sを使います。",
           "title" : "共有メニューを開く"
         },
         {
@@ -73796,6 +73928,6 @@
       }
     }
   ],
-  "revision" : 20261264,
+  "revision" : 20261268,
   "schemaVersion" : 2
 }
