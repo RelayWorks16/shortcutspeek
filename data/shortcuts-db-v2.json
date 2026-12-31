@@ -49029,6 +49029,45 @@
         },
         {
           "aliases" : [
+            "Open Home"
+          ],
+          "category" : "検索・移動",
+          "id" : "evernote.open-home",
+          "keyLabel" : "⌥⌘1",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Mac版Evernoteがアクティブで、既定キー割り当ての場合。",
+          "title" : "ホームを開く"
+        },
+        {
+          "aliases" : [
+            "Open Shared with Me"
+          ],
+          "category" : "検索・移動",
+          "id" : "evernote.open-shared",
+          "keyLabel" : "⌥⌘8",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Mac版Evernoteがアクティブで、既定キー割り当ての場合。",
+          "title" : "共有されたノートを開く"
+        },
+        {
+          "aliases" : [
+            "Open Templates"
+          ],
+          "category" : "検索・移動",
+          "id" : "evernote.open-templates",
+          "keyLabel" : "⌥⌘9",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Mac版Evernoteがアクティブで、既定キー割り当ての場合。",
+          "title" : "テンプレートを開く"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "検索・移動",
@@ -73928,6 +73967,6 @@
       }
     }
   ],
-  "revision" : 20261268,
+  "revision" : 20261269,
   "schemaVersion" : 2
 }
