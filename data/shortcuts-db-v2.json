@@ -45576,6 +45576,48 @@
         },
         {
           "aliases" : [
+            "Read Out Loud",
+            "音声読み上げ"
+          ],
+          "category" : "アクセシビリティ",
+          "id" : "adobe-acrobat.read-document",
+          "keyLabel" : "⇧⌘B",
+          "legacyTitles" : [
+
+          ],
+          "note" : "読み上げが有効な場合。",
+          "title" : "文書全体を読み上げ"
+        },
+        {
+          "aliases" : [
+            "Read Out Loud",
+            "音声読み上げ"
+          ],
+          "category" : "アクセシビリティ",
+          "id" : "adobe-acrobat.pause-reading",
+          "keyLabel" : "⇧⌘C",
+          "legacyTitles" : [
+
+          ],
+          "note" : "読み上げ中に使用。",
+          "title" : "読み上げを一時停止"
+        },
+        {
+          "aliases" : [
+            "Read Out Loud",
+            "音声読み上げ"
+          ],
+          "category" : "アクセシビリティ",
+          "id" : "adobe-acrobat.stop-reading",
+          "keyLabel" : "⇧⌘E",
+          "legacyTitles" : [
+
+          ],
+          "note" : "読み上げ中に使用。",
+          "title" : "読み上げを停止"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "アクセシビリティ",
@@ -73967,6 +74009,6 @@
       }
     }
   ],
-  "revision" : 20261269,
+  "revision" : 20270101,
   "schemaVersion" : 2
 }
