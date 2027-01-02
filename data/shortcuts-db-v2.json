@@ -28337,6 +28337,20 @@
         },
         {
           "aliases" : [
+            "Grid view",
+            "ページ一覧"
+          ],
+          "category" : "表示・ページ",
+          "id" : "canva.grid-view",
+          "keyLabel" : "⌥⌘3",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Canvaエディターでページ一覧をグリッド表示します。",
+          "title" : "グリッドビュー"
+        },
+        {
+          "aliases" : [
 
           ],
           "category" : "表示・ページ",
@@ -35379,7 +35393,8 @@
         },
         {
           "aliases" : [
-
+            "Select effort",
+            "モデル選択を開く"
           ],
           "category" : "入力・モード",
           "id" : "chatgpt.model",
@@ -35387,7 +35402,7 @@
           "legacyTitles" : [
             "モデル選択を開く"
           ],
-          "title" : "モデル選択を開く"
+          "title" : "思考量を選択"
         },
         {
           "aliases" : [
@@ -40441,6 +40456,45 @@
           ],
           "note" : "ソースビューアまたはタイムラインで位置を指定します。",
           "title" : "アウト点を設定"
+        },
+        {
+          "aliases" : [
+            "範囲を解除"
+          ],
+          "category" : "マーク",
+          "id" : "davinci-resolve.clear-in",
+          "keyLabel" : "⌥I",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Resolve 20標準Mac割り当て。編集ページで指定済みの点を解除します。",
+          "title" : "イン点を消去"
+        },
+        {
+          "aliases" : [
+            "範囲を解除"
+          ],
+          "category" : "マーク",
+          "id" : "davinci-resolve.clear-out",
+          "keyLabel" : "⌥O",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Resolve 20標準Mac割り当て。編集ページで指定済みの点を解除します。",
+          "title" : "アウト点を消去"
+        },
+        {
+          "aliases" : [
+            "範囲を解除"
+          ],
+          "category" : "マーク",
+          "id" : "davinci-resolve.clear-in-out",
+          "keyLabel" : "⌥X",
+          "legacyTitles" : [
+
+          ],
+          "note" : "Resolve 20標準Mac割り当て。編集ページで指定済みの点を解除します。",
+          "title" : "イン点とアウト点を消去"
         },
         {
           "aliases" : [
@@ -45886,6 +45940,84 @@
           ],
           "note" : "タイムラインのスナップを切り替えます。",
           "title" : "タイムラインのスナップを切り替え"
+        },
+        {
+          "aliases" : [
+            "パネル切り替え"
+          ],
+          "category" : "パネル",
+          "id" : "adobe-premiere-pro.project-panel",
+          "keyLabel" : "⇧1",
+          "legacyTitles" : [
+
+          ],
+          "note" : "標準のmacOSキーボード割り当て。",
+          "title" : "プロジェクトパネルを開く"
+        },
+        {
+          "aliases" : [
+            "パネル切り替え"
+          ],
+          "category" : "パネル",
+          "id" : "adobe-premiere-pro.source-monitor",
+          "keyLabel" : "⇧2",
+          "legacyTitles" : [
+
+          ],
+          "note" : "標準のmacOSキーボード割り当て。",
+          "title" : "ソースモニターを開く"
+        },
+        {
+          "aliases" : [
+            "パネル切り替え"
+          ],
+          "category" : "パネル",
+          "id" : "adobe-premiere-pro.effect-controls",
+          "keyLabel" : "⇧5",
+          "legacyTitles" : [
+
+          ],
+          "note" : "標準のmacOSキーボード割り当て。",
+          "title" : "エフェクトコントロールを開く"
+        },
+        {
+          "aliases" : [
+            "パネル切り替え"
+          ],
+          "category" : "パネル",
+          "id" : "adobe-premiere-pro.audio-track-mixer",
+          "keyLabel" : "⇧6",
+          "legacyTitles" : [
+
+          ],
+          "note" : "標準のmacOSキーボード割り当て。",
+          "title" : "オーディオトラックミキサーを開く"
+        },
+        {
+          "aliases" : [
+            "パネル切り替え"
+          ],
+          "category" : "パネル",
+          "id" : "adobe-premiere-pro.media-browser",
+          "keyLabel" : "⇧8",
+          "legacyTitles" : [
+
+          ],
+          "note" : "標準のmacOSキーボード割り当て。",
+          "title" : "メディアブラウザーを開く"
+        },
+        {
+          "aliases" : [
+            "パネル切り替え"
+          ],
+          "category" : "パネル",
+          "id" : "adobe-premiere-pro.audio-clip-mixer",
+          "keyLabel" : "⇧9",
+          "legacyTitles" : [
+
+          ],
+          "note" : "標準のmacOSキーボード割り当て。",
+          "title" : "オーディオクリップミキサーを開く"
         },
         {
           "aliases" : [
@@ -74009,6 +74141,6 @@
       }
     }
   ],
-  "revision" : 20270101,
+  "revision" : 20270105,
   "schemaVersion" : 2
 }
